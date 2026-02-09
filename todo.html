@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App</title>
+<link rel="stylesheet" href="css2.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+     <h1>Manage Your Daily Task</h1>
+<form class="inputContent">
+<input type="text" class="addTask" placeholder="Add task..">
+<button aria-label="Add task" class="taskBtn"><i class="fas fa-plus"></i></button>
+</form>
+<div class="taskContainer">
+<div class="searchTaskCont">
+<input type="text" name="" id="searchTask" placeholder="Search task...">
+<span aria-label="search"><i class="fas fa-search"></i></span>
+</div>
+
+<ul id="taskList" class="taskList">
+<!-- <li>
+<span class="taskAdded">Task1</span>
+<button aria-label="Edit task" class="editTask"><i class="fas fa-edit"></i></button>
+<button aria-label="Delete task" class="delteTask"><i class="fas fa-times"></i></button>
+<button aria-label="Mark complete"  class="markComplte"><i class="fas fa-check"></i></button>
+</li> -->
+</ul>
+</div>
+<div class="footer">
+<h3>Manage your day</h3>
+<h3 class="dayName"></h3>
+<div class="copyRight">
+<p>&copy; <span>Copyright Reserved</span></p>
+</div>
+</div>
+    </div>
+<script src="todo.js"></script>
+  </body>
+</html>
